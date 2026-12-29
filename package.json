@@ -1,0 +1,26 @@
+{
+  "name": "x402-kit",
+  "version": "0.1.0",
+  "description": "TypeScript SDK + CLI for x402 (HTTP 402) payments on Stellar testnet",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": { "x402": "dist/cli.js" },
+  "scripts": {
+    "build": "tsc",
+    "test": "tsx test/e2e.ts",
+    "demo": "tsx src/cli.ts demo-server"
+  },
+  "keywords": ["x402", "stellar", "payments", "ai-agents", "soroban"],
+  "license": "Apache-2.0",
+  "dependencies": {
+    "@stellar/stellar-sdk": "^17.5.0",
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.0",
+    "tsx": "^4.20.0",
+    "@types/node": "^22.0.0",
+    "@types/express": "^5.0.0"
+  }
+}
